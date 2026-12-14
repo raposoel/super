@@ -1,0 +1,181 @@
+{
+  "id": "invencivel-br",
+  "title": "Invencivel BR",
+  "description": "Tradução para português do Brasil do sistema Invincible - Superhero Roleplaying (hodpub/invincible): interface e compêndios próprios em português (em andamento). Usa a terminologia da edição da Tria Editora. Uso interno.",
+  "version": "1.10.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Uso interno"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "invincible",
+        "type": "system",
+        "compatibility": {
+          "minimum": "2.1.8"
+        }
+      }
+    ]
+  },
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json",
+      "system": "invincible"
+    }
+  ],
+  "esmodules": [
+    "scripts/redirecionar-lesoes.mjs",
+    "scripts/traducoes-fixas.mjs"
+  ],
+  "packs": [
+    {
+      "name": "lesoes-criticas",
+      "label": "Lesões Críticas",
+      "path": "packs/lesoes-criticas",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "tabelas",
+      "label": "Tabelas de Rolagem",
+      "path": "packs/tabelas",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "efeitos",
+      "label": "Efeitos",
+      "path": "packs/efeitos",
+      "type": "ActiveEffect",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "fontes-de-poder",
+      "label": "Fontes de Poder",
+      "path": "packs/fontes-de-poder",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "poderes",
+      "label": "Poderes",
+      "path": "packs/poderes",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "talentos",
+      "label": "Talentos",
+      "path": "packs/talentos",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "desvantagens",
+      "label": "Desvantagens",
+      "path": "packs/desvantagens",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "melhorias",
+      "label": "Melhorias",
+      "path": "packs/melhorias",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "limites",
+      "label": "Limites",
+      "path": "packs/limites",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "equipamentos",
+      "label": "Equipamentos",
+      "path": "packs/equipamentos",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Invencivel BR",
+      "sorting": "m",
+      "color": "#0096cb",
+      "packs": [
+        "lesoes-criticas",
+        "tabelas",
+        "macros",
+        "efeitos",
+        "fontes-de-poder",
+        "poderes",
+        "talentos",
+        "desvantagens",
+        "melhorias",
+        "limites",
+        "equipamentos"
+      ]
+    }
+  ]
+}

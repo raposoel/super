@@ -1,0 +1,557 @@
+{
+  "INVINCIBLE": {
+    "Ability": {
+      "Str": {
+        "long": "Strength",
+        "abbr": "str"
+      },
+      "Con": {
+        "long": "Constitution",
+        "abbr": "con"
+      },
+      "Dex": {
+        "long": "Dexterity",
+        "abbr": "dex"
+      },
+      "Int": {
+        "long": "Intelligence",
+        "abbr": "int"
+      },
+      "Wis": {
+        "long": "Wisdom",
+        "abbr": "wis"
+      },
+      "Cha": {
+        "long": "Charisma",
+        "abbr": "cha"
+      }
+    },
+    "SheetLabels": {
+      "Actor": "Invincible Actor Sheet",
+      "Item": "Invincible Item Sheet"
+    },
+    "Actor": {
+      "Tabs": {
+        "Biography": "Biography",
+        "Portrait": "Portrait",
+        "Personal": "Personal Stuff",
+        "Powers": "Powers & Boosts",
+        "Talents": "Talents & Drawbacks",
+        "Injuries": "Critical Injuries",
+        "Gear": "Gear",
+        "Spells": "Spells",
+        "Effects": "Effects"
+      },
+      "base": {
+        "FIELDS": {
+          "biography": {
+            "label": "Biography"
+          },
+          "attributes": {
+            "label": "Attributes",
+            "graduation": {
+              "0": "No",
+              "1": "Poor",
+              "2": "Typical",
+              "3": "Good",
+              "4": "Great",
+              "5": "Extraordinary",
+              "6": "Incredible",
+              "7": "Amazing",
+              "8": "Astounding",
+              "9": "Phenomenal",
+              "10": "Awesome",
+              "11": "Godlike",
+              "12": "Invincible"
+            },
+            "fighting.label": "Fighting",
+            "agility.label": "Agility",
+            "strength.label": "Strength",
+            "reason.label": "Reason",
+            "intuition.label": "Intuition",
+            "presence.label": "Presence"
+          },
+          "civilianName.label": "Civilian Name",
+          "role.label": "Role",
+          "appearance.label": "Appearance",
+          "reputation.label": "Reputation",
+          "karma.label": "Karma",
+          "occupation.label": "Occupation",
+          "personality.label": "Personality",
+          "drive.label": "Drive",
+          "flaw.label": "Flaw",
+          "relationships.label": "Key Relationships",
+          "team.label": "Team",
+          "teamBase.label": "Base",
+          "derived": {
+            "health": {
+              "value": {
+                "label": "Health"
+              }
+            },
+            "resolve": {
+              "value": {
+                "label": "Resolve"
+              }
+            },
+            "slugfest": {
+              "label": "Slugfest",
+              "tooltip": "Base <strong>Slugfest</strong> damage {max}",
+              "slugfest": "Slugfest",
+              "damage": "Slugfest Damage",
+              "charge": "Charge",
+              "grapple": "Grapple",
+              "wreckZone": "{attack} + Wreck Zone",
+              "wreckZoneBonus": "Wreck Zone"
+            }
+          },
+          "resources.label": "Resources",
+          "dodge": {
+            "label": "Dodge"
+          },
+          "block": {
+            "label": "Block"
+          }
+        }
+      },
+      "Superhero": {
+        "FIELDS": {
+          "name": {
+            "label": "Hero Name"
+          }
+        }
+      },
+      "Npc": {
+        "FIELDS": {
+          "name": {
+            "label": "Name"
+          }
+        }
+      },
+      "Minions": {
+        "FIELDS": {
+          "name.label": "Minions Name",
+          "derived": {
+            "health.value.label": "Minions",
+            "resolve.value.label": "Resolve"
+          }
+        }
+      },
+      "Challenge": {
+        "FIELDS": {
+          "name.label": "",
+          "subtitle.label": "",
+          "derived.health.value": {
+            "label": "CR",
+            "hint": "Challenge Rating"
+          },
+          "derived.resolve.value": {
+            "label": "TL",
+            "hint": "Time Limit"
+          }
+        }
+      },
+      "Vehicle": {
+        "FIELDS": {
+          "name.label": "Vehicle",
+          "type": {
+            "ground.label": "Ground",
+            "aerial.label": "Aerial",
+            "water.label": "Water",
+            "space.label": "Space",
+            "label": "Type"
+          },
+          "passengers.label": "Passengers",
+          "maneuverability.label": "Maneuverability",
+          "speed.label": "Speed",
+          "derived.health.value": {
+            "label": "D",
+            "hint": "Durability"
+          },
+          "armour.label": "Armour",
+          "cost.label": "Cost"
+        }
+      },
+      "Character": {
+        "FIELDS": {
+          "attributes.level.value": {
+            "label": "Level"
+          }
+        }
+      },
+      "Embed": {
+        "gear": "Gear",
+        "talents": "Talents",
+        "drawback": "Drawback",
+        "minionGroups": "A group of minions has a Health score equal to their number",
+        "knownPowers": "Known Powers",
+        "knownTalents": "Known Talents",
+        "knownDrawbacks": "Known Drawbacks"
+      }
+    },
+    "Item": {
+      "Tabs": {
+        "Attributes": "Attributes",
+        "Description": "Info",
+        "Effects": "Effects",
+        "Automations": "Auto",
+        "Boosts": "Boosts",
+        "Limits": "Limits",
+        "ExtraConfiguration": "Extra Configuration"
+      },
+      "Gear": {
+        "FIELDS": {
+          "cost": {
+            "label": "Cost"
+          },
+          "singleUse": {
+            "label": "Single Use"
+          },
+          "restricted": {
+            "label": "Restricted"
+          }
+        }
+      },
+      "Spell": {
+        "FIELDS": {
+          "level": {
+            "label": "Spell Level"
+          }
+        },
+        "SpellLVL": "Level {level} Spells",
+        "AddLVL": "Add LVL {level}"
+      },
+      "CriticalInjury": {
+        "FIELDS": {
+          "healingTime": {
+            "label": "Healing Time"
+          },
+          "lethal": {
+            "label": "Lethal"
+          }
+        }
+      },
+      "Power": {
+        "FIELDS": {
+          "boosts": {
+            "label": "Boosts",
+            "single": "Boost"
+          },
+          "powerSource": {
+            "label": "Power Source",
+            "hint": "Select the Power Source for this Power:"
+          },
+          "level": {
+            ".label": "",
+            "dynamic": "(dynamic)",
+            "basic.label": "Basic ",
+            "major.label": "Major ",
+            "massive.label": "Massive ",
+            "monstrous.label": "Monstrous "
+          }
+        }
+      },
+      "VehicleWeapon": {
+        "FIELDS": {
+          "cost.label": "Cost",
+          "restricted.label": "Restricted"
+        }
+      }
+    },
+    "Effect": {
+      "Source": "Source",
+      "Toggle": "Toggle Effect",
+      "Temporary": "Temporary Effects",
+      "Passive": "Passive Effects",
+      "Inactive": "Inactive Effects"
+    },
+    "Automation": {
+      "new": "New {type}",
+      "addNew": "Add new Automation",
+      "automate": "Automate {name} [{actor}]",
+      "actorBroken": "\"{actor}\" is broken. Are you sure you want to execute this roll?",
+      "sendToChat": "Send to Chat",
+      "Type": {
+        "label": "Type",
+        "automation": "Automation",
+        "rollAttribute": "Roll Attribute",
+        "rollAttack": "Roll Attack",
+        "rollAttackWithActor": "Roll Attack (with actor)",
+        "rollArmor": "Roll Armor Protection",
+        "modifyRollAttack": "Modify Roll Attack",
+        "reloadWeapon": "Reload / Recharge Weapon",
+        "runMacro": "Run Macro",
+        "consume": "Consume Item",
+        "consumeSupply": "Consume Supply",
+        "runSequence": "Run Automations in Sequence",
+        "rollArmorDamage": "Roll Armor's Damage Protection",
+        "rollArmorBlight": "Roll Armor's Blight Protection",
+        "rollCreatureAttack": "Roll Creature Attack",
+        "rollBirdPower": "Roll Bird Power",
+        "rollUpgrade": "Roll Upgrade",
+        "useGear": "Use Gear",
+        "toggleActiveEffect": "Toggle Active Effect",
+        "usePower": "Use Power",
+        "modifyUsePower": "Modify Use Power"
+      },
+      "Category": {
+        "Default": "Default",
+        "Weapons": "Weapons",
+        "Armor": "Armor",
+        "Talent": "Talent",
+        "Equipment": "Equipment",
+        "Bird": "Bird",
+        "Crew": "Crew",
+        "Upgrades": "Upgrades",
+        "Other": "Other"
+      },
+      "FIELDS": {
+        "selectWhenRolling.label": "Select When Rolling",
+        "rollBonus.label": "Roll Bonus",
+        "showAsSelection": {
+          "label": "Show as Selection"
+        },
+        "attribute": {
+          "label": "Attribute"
+        },
+        "rollAttribute": {
+          "requireAttribute.label": "Requires Attribute",
+          "stressCost.label": "Stress Cost"
+        },
+        "rollAttack": {
+          "notLoaded": "You cannot attack with an weapon that is not loaded/charged.",
+          "postExecutionMacro.label": "Post Execution Macro",
+          "baseDamage.label": "Base Damage",
+          "additionalDamage.label": "Additional Damage",
+          "range.label": "Range",
+          "minRange.label": "Min Range",
+          "maxRange.label": "Max Range",
+          "actualDamage.label": "Actual Damage",
+          "bypassArmor.label": "Bypass Armor",
+          "conditionToApply": {
+            "label": "Condition To Apply",
+            "hint": "Drop a condition item here or paste its UUID on the field"
+          }
+        },
+        "rollArmor": {
+          "armor.label": "Armor"
+        },
+        "reloadWeapon": {
+          "reloaded": "Weapon reloaded / recharged. Suppies consumed: {supplyConsumed}. Supplies available: {newQuantity}."
+        },
+        "toggleActiveEffect": {
+          "activeEffect.label": "Active Effect"
+        },
+        "macro": {
+          "open": "Open Macro",
+          "drop": "Drop a macro here or paste its UUID on the field",
+          "error": "This automation is not of type \"Run Macro\"",
+          "notFound": "Macro not set or not found. Please, verify."
+        },
+        "item": {
+          "open": "Open Item",
+          "drop": "Drop an item here or paste its UUID on the field",
+          "notFound": "Item not set or not found. Please, verify."
+        },
+        "consume": {
+          "noQuantity": "This item does not have a quantity. Check the automation.",
+          "notConsumable": "This item is not marked as consumable. Check the automation.",
+          "notEnough": "You don't have more quantity to use of this item.",
+          "itemUsed": "Item used. New quantity available: {newQuantity}"
+        },
+        "consumeSupply": {
+          "noSupplyConsumed": "This item does not have a supply consumption configuration. Check the item configuration.",
+          "notEnough": "You don't have enough supply to use of this item. Supplies required: {required}. Supplies available: {available}.",
+          "itemUsed": "Item used and supply consumed. Supplies consumed: {supplyConsumed}. Supplies available: {newQuantity}"
+        },
+        "sequence": {
+          "add": "Add Automation to Sequence",
+          "delete": "Delete Automation from Sequence"
+        },
+        "armorRoll": {
+          "notArmor": "The item associated with this automation is not an armor. Please, check the configuration.",
+          "armorRatingTitle": "Damage Protection",
+          "blightProtectionTitle": "Blight Protection",
+          "armorRatingZero": "The armor rating is configured as zero. Check the item configuration.",
+          "blightProtectionZero": "The armor rating is configured as zero. Check the item configuration."
+        },
+        "birdPower": {
+          "noExplorer": "Select an explorer to command the bird.",
+          "notEnoughEnergy": "The bird does not have enough energy to execute this power."
+        },
+        "upgrade": {
+          "noExplorer": "Select an explorer to use the vehicle upgrade."
+        },
+        "modify": {
+          "autoModify": {
+            "label": "Auto Modify",
+            "hint": "If selected, it will automatically modify the automation. If not, it will allow you to select if you want to use the boost/limit."
+          },
+          "description.label": "Description"
+        }
+      }
+    },
+    "Roll": {
+      "bonus": "Bonus",
+      "damage": "Damage",
+      "brokenByDamageAndStress": "This actor is broken by damage and stress. Do you want to proceed with the roll?",
+      "brokenByDamage": "This actor is broken by damage. Do you want to proceed with the roll?",
+      "brokenByStress": "This actor is broken by stress. Do you want to proceed with the roll?"
+    },
+    "Chat": {
+      "BoostRoll": {
+        "Flavor": "{power} - Boost"
+      },
+      "DamageInfo": {
+        "DamageTaken": "Damage Taken",
+        "DamageInfo": "<strong>{actor}</strong> took <strong>{damage}</strong> damage.",
+        "CriticalInjury": "They also took <strong>{ciName}</strong> critical injury."
+      }
+    },
+    "Stunts": {
+      "DoubleDamage": {
+        "label": "Double Damage",
+        "stunt": "Double Damage"
+      },
+      "Knockback": {
+        "label": "Knockback",
+        "stunt": "Knockback: {value} zone(s)"
+      },
+      "Stun": {
+        "label": "Stun",
+        "stunt": "Stun"
+      },
+      "BangHeads": {
+        "label": "Bang Heads",
+        "stunt": "Bang Heads ({value}): damage {damage}"
+      },
+      "Suppressed": {
+        "label": "Suppressed",
+        "stunt": "Suppressed"
+      },
+      "TrickShot": {
+        "label": "TrickShot",
+        "stunt": "TrickShot"
+      },
+      "Trap": {
+        "label": "Trap",
+        "stunt": "Trap"
+      },
+      "Disarm": {
+        "label": "Disarm",
+        "stunt": "Disarm"
+      },
+      "DeadlyHit": {
+        "label": "Deadly Hit",
+        "stunt": "Deadly Hit"
+      },
+      "SpecialStunt": {
+        "label": "Special Stunt",
+        "stunt": "Special Stunt"
+      },
+      "YourOwn": {
+        "label": "Your Own",
+        "stunt": "Your Own"
+      },
+      "Slam": {
+        "label": "Slam",
+        "stunt": "Slam"
+      },
+      "ApplyStunts": "Apply Stunts"
+    },
+    "Settings": {
+      "showItemDescription": {
+        "label": "Show Item Description",
+        "hint": "Show/hide the item description on the actors sheet."
+      }
+    },
+    "Effects": {
+      "system.attributes.fighting.value": "Attribute: Fighting",
+      "system.attributes.agility.value": "Attribute: Agility",
+      "system.attributes.strength.value": "Attribute: Strength",
+      "system.attributes.reason.value": "Attribute: Reason",
+      "system.attributes.intuition.value": "Attribute: Intuition",
+      "system.attributes.presence.value": "Attribute: Presence",
+      "bonus.fighting": "All Rolls for Attribute Fighting",
+      "bonus.agility": "All Rolls for Attribute Agility",
+      "bonus.strength": "All Rolls for Attribute Strength",
+      "bonus.reason": "All Rolls for Attribute Reason",
+      "bonus.intuition": "All Rolls for Attribute Intuition",
+      "bonus.presence": "All Rolls for Attribute Presence",
+      "system.maxPush.fighting": "Changes the number of Max Push for the Attribute Fighting",
+      "system.maxPush.agility": "Changes the number of Max Push for the Attribute Agility",
+      "system.maxPush.strength": "Changes the number of Max Push for the Attribute Strength",
+      "system.maxPush.reason": "Changes the number of Max Push for the Attribute Reason",
+      "system.maxPush.intuition": "Changes the number of Max Push for the Attribute Intuition",
+      "system.maxPush.presence": "Changes the number of Max Push for the Attribute Presence",
+      "system.maxPush.all": "Changes the number of Max Push for all rolls",
+      "bonus.armorProtection": "Set the Armor value",
+      "system.derived.slugfest.bonus": "Slugfest Attack",
+      "system.derived.slugfest.damage": "Slugfest Damage",
+      "bonus.block": "Block Bonus",
+      "bonus.dodge": "Dodge Bonus",
+      "bonus.charge": "Charge Attack",
+      "bonus.grapple": "Grapple Attack",
+      "bonus.attack": "Any Attack (Slugfest, Charge, Grapple, any Roll Attack automation)",
+      "system.derived.health.bonus": "Maximum Health",
+      "system.derived.resolve.bonus": "Maximum Resolve",
+      "system.biography": "Biography",
+      "system.civilianName": "Civilan Name",
+      "system.role": "Role",
+      "system.appearance": "Appearance",
+      "system.reputation": "Reputation",
+      "system.karma": "Karma",
+      "system.resources": "Resources",
+      "system.occupation": "Occupation",
+      "system.personality": "Personality",
+      "system.drive": "Drive",
+      "system.flaw": "Flaw",
+      "system.relationships": "Relationships",
+      "system.team": "Team",
+      "system.teamBase": "Team Base",
+      "token.texture.src": "Token Texture"
+    },
+    "SystemManual": "Invincible System Manual"
+  },
+  "YZUR": {
+    "CHAT.ROLL": {
+      "Success": "Successes",
+      "Push": "Push",
+      "Accept": "Accept",
+      "EnergyUsed": "Energy Used",
+      "AttackDamage": "Attack Damage",
+      "Trauma": "Stress",
+      "ATTACK": {
+        "DAMAGE": "Attack Damage",
+        "RANGE": "Range",
+        "CRITICAL": "Crit. Threshold",
+        "STUNTS": "Stunts",
+        "ARMOR": "Armor",
+        "ApplyDamage": "Apply Damage"
+      }
+    },
+    "DIETERMS": {
+      "BaseDie": "Base Success Count"
+    }
+  },
+  "TYPES": {
+    "Actor": {
+      "superhero": "Superhero",
+      "npc": "NPC",
+      "challenge": "Challenge",
+      "minions": "Minions",
+      "vehicle": "Vehicle"
+    },
+    "Item": {
+      "powerSource": "Power Source",
+      "power": "Power",
+      "talent": "Talent",
+      "drawback": "Drawback",
+      "gear": "Gear",
+      "criticalInjury": "Critical Injury",
+      "boost": "Boost",
+      "limit": "Limit",
+      "vehicleWeapon": "Vehicle Weapon"
+    }
+  }
+}
