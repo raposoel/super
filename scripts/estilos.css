@@ -1,0 +1,2 @@
+/* Invencivel BR: mensagens de confirmação (estresse/incapacitado) com a mesma fonte dos botões do sistema */
+dialog.dialog .window-content, .application.dialog .window-content, .dialog-v2 .window-content { font-family: Comic, sans-serif; }

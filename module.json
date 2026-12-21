@@ -2,7 +2,7 @@
   "id": "invencivel-br",
   "title": "Invencivel BR",
   "description": "Tradução para português do Brasil do sistema Invincible - Superhero Roleplaying (hodpub/invincible): interface e compêndios próprios em português (em andamento). Usa a terminologia da edição da Tria Editora. Uso interno.",
-  "version": "1.10.0",
+  "version": "2.1.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -33,7 +33,9 @@
   ],
   "esmodules": [
     "scripts/redirecionar-lesoes.mjs",
-    "scripts/traducoes-fixas.mjs"
+    "scripts/traducoes-fixas.mjs",
+    "scripts/regras-do-livro.mjs",
+    "scripts/nivel-dos-poderes.mjs"
   ],
   "packs": [
     {
@@ -64,7 +66,7 @@
       "path": "packs/macros",
       "type": "Macro",
       "ownership": {
-        "PLAYER": "NONE",
+        "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       },
       "system": "invincible"
@@ -156,6 +158,50 @@
         "ASSISTANT": "OWNER"
       },
       "system": "invincible"
+    },
+    {
+      "name": "herois-e-viloes",
+      "label": "Heróis e Vilões",
+      "path": "packs/herois-e-viloes",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "pnjs-e-criaturas",
+      "label": "PNJs e Criaturas",
+      "path": "packs/pnjs-e-criaturas",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "livro-basico",
+      "label": "Livro Básico",
+      "path": "packs/livro-basico",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
+    },
+    {
+      "name": "aventuras",
+      "label": "Aventuras",
+      "path": "packs/aventuras",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "invincible"
     }
   ],
   "packFolders": [
@@ -174,8 +220,16 @@
         "desvantagens",
         "melhorias",
         "limites",
-        "equipamentos"
+        "equipamentos",
+        "herois-e-viloes",
+        "pnjs-e-criaturas",
+        "livro-basico",
+        "aventuras"
       ]
     }
+  ],
+  "styles": [
+    "scripts/core.css",
+    "scripts/estilos.css"
   ]
 }

@@ -1,0 +1,567 @@
+{
+  "INVINCIBLE": {
+    "Ability": {
+      "Str": {
+        "long": "Força",
+        "abbr": "for"
+      },
+      "Con": {
+        "long": "Constituição",
+        "abbr": "con"
+      },
+      "Dex": {
+        "long": "Destreza",
+        "abbr": "des"
+      },
+      "Int": {
+        "long": "Inteligência",
+        "abbr": "int"
+      },
+      "Wis": {
+        "long": "Sabedoria",
+        "abbr": "sab"
+      },
+      "Cha": {
+        "long": "Carisma",
+        "abbr": "car"
+      }
+    },
+    "SheetLabels": {
+      "Actor": "Ficha de Ator de Invencível",
+      "Item": "Ficha de Item de Invencível"
+    },
+    "Actor": {
+      "Tabs": {
+        "Biography": "Biografia",
+        "Portrait": "Retrato",
+        "Personal": "Coisas Pessoais",
+        "Powers": "Poderes e Melhorias",
+        "Talents": "Talentos e Desvantagens",
+        "Injuries": "Lesões Críticas",
+        "Gear": "Equipamento",
+        "Spells": "Magias",
+        "Effects": "Efeitos"
+      },
+      "base": {
+        "FIELDS": {
+          "biography": {
+            "label": "Biografia"
+          },
+          "attributes": {
+            "label": "Atributos",
+            "graduation": {
+              "0": "Nenhum",
+              "1": "Ruim",
+              "2": "Comum",
+              "3": "Bom",
+              "4": "Excelente",
+              "5": "Extraordinário",
+              "6": "Incrível",
+              "7": "Sensacional",
+              "8": "Espetacular",
+              "9": "Fenomenal",
+              "10": "Fantástico",
+              "11": "Formidável",
+              "12": "Invencível"
+            },
+            "fighting.label": "Luta",
+            "agility.label": "Agilidade",
+            "strength.label": "Força",
+            "reason.label": "Intelecto",
+            "intuition.label": "Intuição",
+            "presence.label": "Presença"
+          },
+          "civilianName.label": "Nome Civil",
+          "role.label": "Papel",
+          "appearance.label": "Aparência",
+          "reputation.label": "Reputação",
+          "karma.label": "Carma",
+          "occupation.label": "Ocupação",
+          "personality.label": "Personalidade",
+          "drive.label": "Motivação",
+          "flaw.label": "Defeito",
+          "relationships.label": "Relacionamentos Principais",
+          "team.label": "Equipe",
+          "teamBase.label": "Base",
+          "derived": {
+            "health": {
+              "value": {
+                "label": "Vida"
+              }
+            },
+            "resolve": {
+              "value": {
+                "label": "Determinação"
+              }
+            },
+            "slugfest": {
+              "label": "Pancadaria",
+              "tooltip": "Dano básico de <strong>Pancadaria</strong> {max}",
+              "slugfest": "Pancadaria",
+              "damage": "Dano de Pancadaria",
+              "charge": "Investida",
+              "grapple": "Agarrar",
+              "wreckZone": "{attack} + Destruir Zona",
+              "wreckZoneBonus": "Destruir Zona"
+            }
+          },
+          "resources.label": "Recursos",
+          "dodge": {
+            "label": "Esquiva"
+          },
+          "block": {
+            "label": "Bloqueio"
+          }
+        }
+      },
+      "Superhero": {
+        "FIELDS": {
+          "name": {
+            "label": "Nome do Herói"
+          }
+        }
+      },
+      "Npc": {
+        "FIELDS": {
+          "name": {
+            "label": "Nome"
+          }
+        }
+      },
+      "Minions": {
+        "FIELDS": {
+          "name.label": "Nome dos Lacaios",
+          "derived": {
+            "health.value.label": "Lacaios",
+            "resolve.value.label": "Determinação"
+          }
+        }
+      },
+      "Challenge": {
+        "FIELDS": {
+          "name.label": "",
+          "subtitle.label": "",
+          "derived.health.value": {
+            "label": "VD",
+            "hint": "Valor de Desafio"
+          },
+          "derived.resolve.value": {
+            "label": "LT",
+            "hint": "Limite de Tempo"
+          }
+        }
+      },
+      "Vehicle": {
+        "FIELDS": {
+          "name.label": "Veículo",
+          "type": {
+            "ground.label": "Terrestre",
+            "aerial.label": "Aéreo",
+            "water.label": "Aquático",
+            "space.label": "Espacial",
+            "label": "Tipo"
+          },
+          "passengers.label": "Passageiros",
+          "maneuverability.label": "Manobrabilidade",
+          "speed.label": "Velocidade",
+          "derived.health.value": {
+            "label": "D",
+            "hint": "Durabilidade"
+          },
+          "armour.label": "Armadura",
+          "cost.label": "Custo"
+        }
+      },
+      "Character": {
+        "FIELDS": {
+          "attributes.level.value": {
+            "label": "Nível"
+          }
+        }
+      },
+      "Embed": {
+        "gear": "Equipamento",
+        "talents": "Talentos",
+        "drawback": "Desvantagem",
+        "minionGroups": "O valor de Vida de um grupo de lacaios é igual à quantidade de integrantes",
+        "knownPowers": "Poderes Conhecidos",
+        "knownTalents": "Talentos Conhecidos",
+        "knownDrawbacks": "Desvantagens Conhecidas"
+      }
+    },
+    "Item": {
+      "Tabs": {
+        "Attributes": "Atributos",
+        "Description": "Info",
+        "Effects": "Efeitos",
+        "Automations": "Auto",
+        "Boosts": "Melhorias",
+        "Limits": "Limites",
+        "ExtraConfiguration": "Configuração Extra"
+      },
+      "Gear": {
+        "FIELDS": {
+          "cost": {
+            "label": "Custo"
+          },
+          "singleUse": {
+            "label": "Uso Único"
+          },
+          "restricted": {
+            "label": "Restrito"
+          },
+          "quantity": {
+            "label": "Quantidade"
+          }
+        }
+      },
+      "Spell": {
+        "FIELDS": {
+          "level": {
+            "label": "Nível da Magia"
+          }
+        },
+        "SpellLVL": "Magias de Nível {level}",
+        "AddLVL": "Adicionar Nível {level}"
+      },
+      "CriticalInjury": {
+        "FIELDS": {
+          "healingTime": {
+            "label": "Tempo de Cura"
+          },
+          "lethal": {
+            "label": "Letal"
+          }
+        }
+      },
+      "Power": {
+        "FIELDS": {
+          "boosts": {
+            "label": "Melhorias",
+            "single": "Melhoria"
+          },
+          "powerSource": {
+            "label": "Fonte de Poder",
+            "hint": "Selecione a Fonte de Poder deste Poder:"
+          },
+          "level": {
+            ".label": "",
+            "dynamic": "(dinâmico)",
+            "basic.label": "Básico ",
+            "major.label": "Maior ",
+            "massive.label": "Extremo ",
+            "monstrous.label": "Monstruoso "
+          }
+        }
+      },
+      "VehicleWeapon": {
+        "FIELDS": {
+          "cost.label": "Custo",
+          "restricted.label": "Restrito"
+        }
+      }
+    },
+    "Effect": {
+      "Source": "Origem",
+      "Toggle": "Alternar Efeito",
+      "Temporary": "Efeitos Temporários",
+      "Passive": "Efeitos Passivos",
+      "Inactive": "Efeitos Inativos"
+    },
+    "Automation": {
+      "new": "Novo(a) {type}",
+      "addNew": "Adicionar nova automação",
+      "automate": "Automatizar {name} [{actor}]",
+      "actorBroken": "\"{actor}\" está incapacitado(a) ou estressado(a). Tem certeza de que deseja executar esta rolagem?",
+      "sendToChat": "Enviar para o Chat",
+      "Type": {
+        "label": "Tipo",
+        "automation": "Automação",
+        "rollAttribute": "Rolar Atributo",
+        "rollAttack": "Rolar Ataque",
+        "rollAttackWithActor": "Rolar Ataque (com ator)",
+        "rollArmor": "Rolar Proteção da Armadura",
+        "modifyRollAttack": "Modificar Rolagem de Ataque",
+        "reloadWeapon": "Recarregar Arma",
+        "runMacro": "Executar Macro",
+        "consume": "Consumir Item",
+        "consumeSupply": "Consumir Suprimento",
+        "runSequence": "Executar Automações em Sequência",
+        "rollArmorDamage": "Rolar Proteção contra Dano da Armadura",
+        "rollArmorBlight": "Rolar Proteção contra Praga da Armadura",
+        "rollCreatureAttack": "Rolar Ataque de Criatura",
+        "rollBirdPower": "Rolar Poder da Ave",
+        "rollUpgrade": "Rolar Aprimoramento",
+        "useGear": "Usar Equipamento",
+        "toggleActiveEffect": "Alternar Efeito Ativo",
+        "usePower": "Usar Poder",
+        "modifyUsePower": "Modificar Uso de Poder"
+      },
+      "Category": {
+        "Default": "Padrão",
+        "Weapons": "Armas",
+        "Armor": "Armadura",
+        "Talent": "Talento",
+        "Equipment": "Equipamento",
+        "Bird": "Ave",
+        "Crew": "Tripulação",
+        "Upgrades": "Aprimoramentos",
+        "Other": "Outros"
+      },
+      "FIELDS": {
+        "selectWhenRolling.label": "Selecionar ao Rolar",
+        "rollBonus.label": "Bônus de Rolagem",
+        "showAsSelection": {
+          "label": "Exibir como Seleção"
+        },
+        "attribute": {
+          "label": "Atributo"
+        },
+        "rollAttribute": {
+          "requireAttribute.label": "Requer Atributo",
+          "stressCost.label": "Custo de Estresse"
+        },
+        "rollAttack": {
+          "notLoaded": "Você não pode atacar com uma arma que não está carregada.",
+          "postExecutionMacro.label": "Macro Pós-Execução",
+          "baseDamage.label": "Dano Básico",
+          "additionalDamage.label": "Dano Adicional",
+          "range.label": "Alcance",
+          "minRange.label": "Alcance Mínimo",
+          "maxRange.label": "Alcance Máximo",
+          "actualDamage.label": "Dano Real",
+          "bypassArmor.label": "Ignorar Armadura",
+          "conditionToApply": {
+            "label": "Condição a Aplicar",
+            "hint": "Solte um item de condição aqui ou cole o UUID dele no campo"
+          },
+          "stressCost": {
+            "label": "Custo de Estresse"
+          }
+        },
+        "rollArmor": {
+          "armor.label": "Armadura"
+        },
+        "reloadWeapon": {
+          "reloaded": "Arma recarregada. Suprimentos consumidos: {supplyConsumed}. Suprimentos disponíveis: {newQuantity}."
+        },
+        "toggleActiveEffect": {
+          "activeEffect.label": "Efeito Ativo"
+        },
+        "macro": {
+          "open": "Abrir Macro",
+          "drop": "Solte uma macro aqui ou cole o UUID dela no campo",
+          "error": "Esta automação não é do tipo \"Executar Macro\"",
+          "notFound": "Macro não definida ou não encontrada. Verifique."
+        },
+        "item": {
+          "open": "Abrir Item",
+          "drop": "Solte um item aqui ou cole o UUID dele no campo",
+          "notFound": "Item não definido ou não encontrado. Verifique."
+        },
+        "consume": {
+          "noQuantity": "Este item não tem quantidade. Verifique a automação.",
+          "notConsumable": "Este item não está marcado como consumível. Verifique a automação.",
+          "notEnough": "Você não tem mais quantidade deste item para usar.",
+          "itemUsed": "Item usado. Nova quantidade disponível: {newQuantity}"
+        },
+        "consumeSupply": {
+          "noSupplyConsumed": "Este item não possui configuração de consumo de suprimento. Verifique a configuração do item.",
+          "notEnough": "Você não tem suprimento suficiente para usar este item. Suprimentos necessários: {required}. Suprimentos disponíveis: {available}.",
+          "itemUsed": "Item usado e suprimento consumido. Suprimentos consumidos: {supplyConsumed}. Suprimentos disponíveis: {newQuantity}"
+        },
+        "sequence": {
+          "add": "Adicionar Automação à Sequência",
+          "delete": "Remover Automação da Sequência"
+        },
+        "armorRoll": {
+          "notArmor": "O item associado a esta automação não é uma armadura. Verifique a configuração.",
+          "armorRatingTitle": "Proteção contra Dano",
+          "blightProtectionTitle": "Proteção contra Praga",
+          "armorRatingZero": "O valor da armadura está configurado como zero. Verifique a configuração do item.",
+          "blightProtectionZero": "O valor da armadura está configurado como zero. Verifique a configuração do item."
+        },
+        "birdPower": {
+          "noExplorer": "Selecione um explorador para comandar a ave.",
+          "notEnoughEnergy": "A ave não tem energia suficiente para executar este poder."
+        },
+        "upgrade": {
+          "noExplorer": "Selecione um explorador para usar o aprimoramento do veículo."
+        },
+        "modify": {
+          "autoModify": {
+            "label": "Modificar Automaticamente",
+            "hint": "Se marcado, a automação será modificada automaticamente. Se não, você poderá escolher se deseja usar a melhoria/limite."
+          },
+          "description.label": "Descrição"
+        }
+      }
+    },
+    "Roll": {
+      "bonus": "Bônus",
+      "damage": "Dano",
+      "brokenByDamageAndStress": "O personagem está incapacitado e estressado. Tem certeza que quer usar o poder?",
+      "brokenByDamage": "O personagem está incapacitado. Tem certeza que quer usar o poder?",
+      "brokenByStress": "O personagem está estressado. Tem certeza que quer usar o poder?"
+    },
+    "Chat": {
+      "BoostRoll": {
+        "Flavor": "{power} - Melhoria"
+      },
+      "DamageInfo": {
+        "DamageTaken": "Dano Sofrido",
+        "DamageInfo": "<strong>{actor}</strong> sofreu <strong>{damage}</strong> de dano (dano do ataque: {attackDamage} | armadura: {armor}).",
+        "CriticalInjury": "Também sofreu a lesão crítica <strong>{ciName}</strong>.",
+        "NoDamage": "Atacado, mas sem dano",
+        "NoDamageInfo": "<strong>{actor}</strong> foi atacado, mas não sofreu dano (dano do ataque: {attackDamage} | armadura: {armor})."
+      }
+    },
+    "Stunts": {
+      "DoubleDamage": {
+        "label": "Dano Dobrado",
+        "stunt": "Dano Dobrado"
+      },
+      "Knockback": {
+        "label": "Repulsão",
+        "stunt": "Repulsão: {value} zona(s)"
+      },
+      "Stun": {
+        "label": "Atordoamento",
+        "stunt": "Atordoamento"
+      },
+      "BangHeads": {
+        "label": "Bater Cabeças",
+        "stunt": "Bater Cabeças ({value}): dano {damage}"
+      },
+      "Suppressed": {
+        "label": "Suprimido",
+        "stunt": "Suprimido"
+      },
+      "TrickShot": {
+        "label": "Tiro de Efeito",
+        "stunt": "Tiro de Efeito"
+      },
+      "Trap": {
+        "label": "Prender",
+        "stunt": "Prender"
+      },
+      "Disarm": {
+        "label": "Desarmar",
+        "stunt": "Desarmar"
+      },
+      "DeadlyHit": {
+        "label": "Acerto Mortal",
+        "stunt": "Acerto Mortal"
+      },
+      "SpecialStunt": {
+        "label": "Façanha Especial",
+        "stunt": "Façanha Especial"
+      },
+      "YourOwn": {
+        "label": "Sua Ideia",
+        "stunt": "Sua Ideia"
+      },
+      "Slam": {
+        "label": "Ímpeto",
+        "stunt": "Ímpeto"
+      },
+      "ApplyStunts": "Aplicar Façanhas"
+    },
+    "Settings": {
+      "showItemDescription": {
+        "label": "Mostrar Descrição dos Itens",
+        "hint": "Mostra ou oculta a descrição dos itens na ficha do ator."
+      }
+    },
+    "Effects": {
+      "system.attributes.fighting.value": "Atributo: Luta",
+      "system.attributes.agility.value": "Atributo: Agilidade",
+      "system.attributes.strength.value": "Atributo: Força",
+      "system.attributes.reason.value": "Atributo: Intelecto",
+      "system.attributes.intuition.value": "Atributo: Intuição",
+      "system.attributes.presence.value": "Atributo: Presença",
+      "bonus.fighting": "Todas as Rolagens do Atributo Luta",
+      "bonus.agility": "Todas as Rolagens do Atributo Agilidade",
+      "bonus.strength": "Todas as Rolagens do Atributo Força",
+      "bonus.reason": "Todas as Rolagens do Atributo Intelecto",
+      "bonus.intuition": "Todas as Rolagens do Atributo Intuição",
+      "bonus.presence": "Todas as Rolagens do Atributo Presença",
+      "system.maxPush.fighting": "Altera o limite de vezes que se pode forçar testes do Atributo Luta",
+      "system.maxPush.agility": "Altera o limite de vezes que se pode forçar testes do Atributo Agilidade",
+      "system.maxPush.strength": "Altera o limite de vezes que se pode forçar testes do Atributo Força",
+      "system.maxPush.reason": "Altera o limite de vezes que se pode forçar testes do Atributo Intelecto",
+      "system.maxPush.intuition": "Altera o limite de vezes que se pode forçar testes do Atributo Intuição",
+      "system.maxPush.presence": "Altera o limite de vezes que se pode forçar testes do Atributo Presença",
+      "system.maxPush.all": "Altera o limite de vezes que se pode forçar testes em todas as rolagens",
+      "bonus.armorProtection": "Define o valor da Armadura",
+      "system.derived.slugfest.bonus": "Ataque de Pancadaria",
+      "system.derived.slugfest.damage": "Dano de Pancadaria",
+      "bonus.block": "Bônus de Bloqueio",
+      "bonus.dodge": "Bônus de Esquiva",
+      "bonus.charge": "Ataque de Investida",
+      "bonus.grapple": "Ataque de Agarrar",
+      "bonus.attack": "Qualquer Ataque (Pancadaria, Investida, Agarrar, qualquer automação de Rolar Ataque)",
+      "system.derived.health.bonus": "Vida Máxima",
+      "system.derived.resolve.bonus": "Determinação Máxima",
+      "system.biography": "Biografia",
+      "system.civilianName": "Nome Civil",
+      "system.role": "Papel",
+      "system.appearance": "Aparência",
+      "system.reputation": "Reputação",
+      "system.karma": "Carma",
+      "system.resources": "Recursos",
+      "system.occupation": "Ocupação",
+      "system.personality": "Personalidade",
+      "system.drive": "Motivação",
+      "system.flaw": "Defeito",
+      "system.relationships": "Relacionamentos",
+      "system.team": "Equipe",
+      "system.teamBase": "Base da Equipe",
+      "token.texture.src": "Textura do Token"
+    },
+    "SystemManual": "Manual do Sistema Invencível"
+  },
+  "YZUR": {
+    "CHAT.ROLL": {
+      "Success": "Sucessos",
+      "Push": "Forçar",
+      "Accept": "Aceitar",
+      "EnergyUsed": "Energia Usada",
+      "AttackDamage": "Dano do Ataque",
+      "Trauma": "Estresse",
+      "ATTACK": {
+        "DAMAGE": "Dano do Ataque",
+        "RANGE": "Alcance",
+        "CRITICAL": "Limiar Crítico",
+        "STUNTS": "Façanhas",
+        "ARMOR": "Armadura",
+        "ApplyDamage": "Aplicar Dano"
+      }
+    },
+    "DIETERMS": {
+      "BaseDie": "Número Base de Sucessos"
+    }
+  },
+  "TYPES": {
+    "Actor": {
+      "superhero": "Super-Herói",
+      "npc": "PNJ",
+      "challenge": "Desafio",
+      "minions": "Lacaios",
+      "vehicle": "Veículo"
+    },
+    "Item": {
+      "powerSource": "Fonte de Poder",
+      "power": "Poder",
+      "talent": "Talento",
+      "drawback": "Desvantagem",
+      "gear": "Equipamento",
+      "criticalInjury": "Lesão Crítica",
+      "boost": "Melhoria",
+      "limit": "Limite",
+      "vehicleWeapon": "Arma de Veículo"
+    }
+  },
+  "Name": "Nome",
+  "Duplicate": "Duplicar"
+}

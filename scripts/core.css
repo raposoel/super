@@ -1,0 +1,366 @@
+/* Invencivel BR: estilo dos diários copiado do invincible-core 1.0.2 (css/invincible-core.css), caminhos para assets/core/. */
+@charset "UTF-8";
+/* Core Book */
+/* Layout */
+/* Typography */
+#invbook.core h3,
+#invbook.core p.h3, .sheet:has(div#invbook).journal-entry .journal-page-header h3, #invbook.core h2,
+#invbook.core p.h2, .sheet:has(div#invbook).journal-entry .journal-page-header h2, #invbook.core h1,
+#invbook.core p.h1, #invbook.core div.toc p.chapter-page-1 a, .sheet.adventure-importer:has(div#adventure-starter-set) .window-content section h2:first-child, .sheet:has(div#invbook).journal-entry .journal-page-header h1 {
+  color: black;
+  border: 0;
+  font-family: "Roboto", sans-serif;
+  text-align: left;
+  margin-bottom: 0.5rem;
+}
+#invbook.core h3.centered,
+#invbook.core p.centered.h3, .sheet:has(div#invbook).journal-entry .journal-page-header h3.centered, #invbook.core h2.centered,
+#invbook.core p.centered.h2, .sheet:has(div#invbook).journal-entry .journal-page-header h2.centered, #invbook.core h1.centered,
+#invbook.core p.centered.h1, #invbook.core div.toc p.chapter-page-1 a.centered, .sheet.adventure-importer:has(div#adventure-starter-set) .window-content section h2.centered:first-child, .sheet:has(div#invbook).journal-entry .journal-page-header h1.centered {
+  text-align: center;
+}
+#invbook.core h3:first-child,
+#invbook.core p.h3:first-child, .sheet:has(div#invbook).journal-entry .journal-page-header h3:first-child, #invbook.core h2:first-child,
+#invbook.core p.h2:first-child, .sheet:has(div#invbook).journal-entry .journal-page-header h2:first-child, #invbook.core h1:first-child,
+#invbook.core p.h1:first-child, #invbook.core div.toc p.chapter-page-1 a:first-child, .sheet.adventure-importer:has(div#adventure-starter-set) .window-content section h2:first-child, .sheet:has(div#invbook).journal-entry .journal-page-header h1:first-child {
+  margin-top: 0;
+}
+#invbook.core img + h3,
+#invbook.core img + p.h3, .sheet:has(div#invbook).journal-entry .journal-page-header img + h3, #invbook.core img + h2,
+#invbook.core img + p.h2, .sheet:has(div#invbook).journal-entry .journal-page-header img + h2, #invbook.core img + h1,
+#invbook.core img + p.h1, #invbook.core div.toc p.chapter-page-1 img + a, .sheet.adventure-importer:has(div#adventure-starter-set) .window-content section img + h2:first-child, .sheet:has(div#invbook).journal-entry .journal-page-header img + h1 {
+  margin-top: 0;
+}
+
+#invbook.core h1,
+#invbook.core p.h1, #invbook.core div.toc p.chapter-page-1 a, .sheet.adventure-importer:has(div#adventure-starter-set) .window-content section h2:first-child, .sheet:has(div#invbook).journal-entry .journal-page-header h1 {
+  font-family: Titles;
+  font-size: 2.7rem;
+  margin-top: 2rem;
+}
+
+#invbook.core h2,
+#invbook.core p.h2, .sheet:has(div#invbook).journal-entry .journal-page-header h2 {
+  display: inline-block;
+  font-family: Titles;
+  font-size: 1.5rem;
+  letter-spacing: 1.5px;
+  margin-top: 2rem;
+  padding: 0.2rem 0.4rem;
+  box-sizing: content-box;
+  background-color: #ffe72a;
+}
+
+#invbook.core h3,
+#invbook.core p.h3, .sheet:has(div#invbook).journal-entry .journal-page-header h3 {
+  width: auto;
+  font-weight: bold;
+}
+
+#invbook.core .serif {
+  font-family: "PT Serif", serif;
+}
+
+#invbook.core .sans, #invbook.core p.blue, #invbook.core p.example, #invbook.core p.story-arc-headline, #invbook.core div.toc p {
+  font-family: "PT Sans", sans-serif !important;
+}
+
+.vehicles p, .vehicles span {
+  font-size: 0.6rem !important;
+}
+
+.sheet:has(div#invbook).journal-entry .journal-page-header h1 {
+  font-weight: 700;
+}
+.sheet.adventure-importer:has(div#adventure-starter-set) .window-content {
+  padding: 0 3rem 1rem;
+  scrollbar-color: #ffe72a transparent;
+  background-image: url(../assets/core/bg-journal.webp);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding: 0 3rem 1rem;
+}
+.sheet.adventure-importer:has(div#adventure-starter-set) .window-content figure img {
+  border: 0;
+  border-radius: 0;
+  object-fit: scale-down;
+}
+.sheet.adventure-importer:has(div#adventure-starter-set) .window-content section h2:first-child {
+  margin-top: 0;
+}
+.sheet.adventure-importer:has(div#adventure-starter-set) .window-content header {
+  display: none;
+}
+.sheet.adventure-importer:has(div#adventure-starter-set) .window-content div#adventure-starter-set ul {
+  column-count: 2;
+  gap: 32px;
+}
+
+/*
+.sheet:has(div#invbook:not(.chapter-page)):not(.text) {
+  .journal-entry-content { background: white }
+
+  .journal-header,
+  .journal-entry-page { box-shadow: none }
+
+  .journal-header {border-bottom: 1px solid $c-lightblue; margin-bottom: 8px;}
+
+  .title {border: none}
+}
+*/
+span.die-symbol {
+  content: "";
+  display: inline-block;
+  width: calc(var(--font-size-16) * 1.1);
+  height: calc(var(--font-size-16) * 1.1);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+  line-height: 1.2;
+}
+span.die-symbol.alert {
+  background-image: url(../assets/core/icons/alert-black.svg);
+}
+
+li.directory-item.entry.compendium.adventure[data-pack="invincible-core.adventures"] {
+  display: none !important;
+}
+
+#invbook.core {
+  /* Margins */
+}
+#invbook.core div.toc p {
+  text-indent: 0;
+}
+#invbook.core div.toc p a {
+  font-size: 1.2rem !important;
+  font-weight: normal;
+}
+#invbook.core div.toc p.chapter-name {
+  margin-top: 32px;
+  text-wrap: balance;
+  text-align: start !important;
+}
+#invbook.core div.toc p.chapter-name a {
+  max-width: 32rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: Titles, sans-serif;
+  font-size: 3rem !important;
+  line-height: 3rem;
+  color: #ffe72a;
+  transform: rotate(-1deg);
+  margin: 4rem auto 1rem auto;
+  text-shadow: 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black, 0 0 4px black;
+}
+#invbook.core div.toc p.chapter-name i {
+  text-shadow: none;
+  color: #0096cb;
+}
+#invbook.core div.toc p.chapter-level-3, #invbook.core div.toc p.chapter-level-2, #invbook.core div.toc p.chapter-page-1 {
+  margin: 1px auto;
+}
+#invbook.core div.toc p.chapter-page-1 {
+  margin-top: 1rem;
+}
+#invbook.core div.toc p.chapter-page-1 a {
+  letter-spacing: 1px;
+  font-size: 1.5rem !important;
+}
+#invbook.core .box.blue.left, #invbook.core p.box.left.example, #invbook.core p.box.left.story-arc-headline {
+  background-color: white;
+  margin: 0;
+  margin-left: -0.5rem;
+  border-top: 1.75rem solid white;
+  border-right: 1.75rem solid white;
+  border-bottom: 1.75rem solid white;
+}
+#invbook.core .box.blue.right, #invbook.core p.box.right.example, #invbook.core p.box.right.story-arc-headline {
+  background-color: white;
+  margin: 0;
+  margin-right: -0.5rem;
+  border-top: 1.75rem solid white;
+  border-left: 1.75rem solid white;
+  border-bottom: 1.75rem solid white;
+}
+#invbook.core .border-box {
+  padding: 1rem;
+  border: solid #0096cb 3px;
+  margin-top: 1rem;
+}
+#invbook.core .border-box hr {
+  background-color: #0096cb;
+  border-color: white;
+}
+#invbook.core .border-box .cartoon-header {
+  margin-top: -2.5rem;
+  border: solid #0096cb 3px;
+}
+#invbook.core .colophon p {
+  text-indent: 0;
+}
+#invbook.core .colophon p.sans, #invbook.core .colophon p.blue, #invbook.core .colophon p.example, #invbook.core .colophon p.story-arc-headline, #invbook.core .colophon div.toc p, #invbook.core div.toc .colophon p {
+  font-family: Comic !important;
+}
+#invbook.core div.cartoon-header {
+  border: 2px solid #0096cb;
+  transform: skew(-5deg) rotate(-1deg);
+  padding: 12px;
+  box-shadow: 3px 3px 0px 0px black;
+  background: white;
+  position: relative;
+  width: fit-content;
+}
+#invbook.core div.cartoon-header * {
+  margin: 0;
+}
+#invbook.core .npcs-page .biography {
+  border-bottom: 1px solid #3465A3;
+}
+#invbook.core .npcs-page .biography p {
+  color: #3465A3;
+}
+#invbook.core h2 + .example,
+#invbook.core p.h2 + .example {
+  border-top: 0 !important;
+  border-bottom: 1px solid #3465A3;
+  padding-bottom: 0.125rem;
+}
+#invbook.core h1.hidden-header, #invbook.core h2.hidden-header, #invbook.core h3.hidden-header {
+  position: absolute;
+  height: 0;
+  visibility: hidden;
+  margin: 0 !important;
+}
+#invbook.core .box + h1,
+#invbook.core .box + h2,
+#invbook.core .box + h3 {
+  margin-top: 0;
+}
+#invbook.core .blue, #invbook.core p.example, #invbook.core p.story-arc-headline {
+  color: #3465A3 !important;
+}
+#invbook.core .blue *, #invbook.core p.example *, #invbook.core p.story-arc-headline * {
+  color: #3465A3;
+}
+#invbook.core .line-above, #invbook.core p.example, #invbook.core p.story-arc-headline {
+  border-top: 1px #3465A3 solid;
+  padding-top: 8px;
+  margin-top: 8px;
+}
+#invbook.core .line-bellow, #invbook.core p.story-arc-headline {
+  border-bottom: 1px #3465A3 solid;
+  padding-bottom: 4px;
+}
+#invbook.core .demi {
+  font-weight: 500;
+}
+#invbook.core .bold, #invbook.core p.story-arc-headline, #invbook.core .sheet:has(div#invbook).journal-entry .journal-page-header h2, .sheet:has(div#invbook).journal-entry .journal-page-header #invbook.core h2, #invbook.core div.toc p.chapter-name a, #invbook.core h2,
+#invbook.core p.h2 {
+  font-weight: 700;
+}
+#invbook.core .black, #invbook.core li.boost::before, #invbook.core li.limit::before, #invbook.core .sheet:has(div#invbook).journal-entry .journal-page-header h1, .sheet:has(div#invbook).journal-entry .journal-page-header #invbook.core h1, #invbook.core .sheet.adventure-importer:has(div#adventure-starter-set) .window-content section h2:first-child, .sheet.adventure-importer:has(div#adventure-starter-set) .window-content section #invbook.core h2:first-child, #invbook.core div.toc p.chapter-page-1 a, #invbook.core h1,
+#invbook.core p.h1 {
+  font-weight: 900;
+}
+#invbook.core .italic, #invbook.core .quote {
+  font-style: italic;
+}
+#invbook.core .upper, #invbook.core .small-caps, #invbook.core .caps, #invbook.core div.toc p.chapter-name a {
+  text-transform: uppercase;
+}
+#invbook.core .centered {
+  text-align: center;
+}
+#invbook.core .lower {
+  text-transform: lowercase;
+}
+#invbook.core .quote {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+  text-indent: 0 !important;
+}
+#invbook.core .no-indent {
+  text-indent: 0 !important;
+}
+#invbook.core .no-justify {
+  text-align: start;
+  hyphens: none;
+}
+#invbook.core .small-caps {
+  letter-spacing: 0.75px;
+  font-size: 0.85rem;
+}
+#invbook.core p:has(+ img[style]) {
+  margin-bottom: 0.25rem;
+}
+#invbook.core p.story-arc-headline {
+  padding: 0;
+}
+#invbook.core p.example {
+  margin-bottom: 1rem;
+  text-indent: 0 !important;
+}
+#invbook.core p.example span:first-child {
+  font-style: normal;
+}
+#invbook.core p.example + p {
+  text-indent: 0 !important;
+}
+#invbook.core p.example:has(+ .blue.statblock, + #invbook.core p.statblock.story-arc-headline, + #invbook.core p.statblock.example) {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #3465A3;
+  margin-bottom: 0.25rem;
+}
+#invbook.core p.example:has(+ .line-above, + #invbook.core p.story-arc-headline, + #invbook.core p.example) {
+  border-bottom: none !important;
+}
+#invbook.core p.example + .blue.statblock, #invbook.core p.example + p.statblock.story-arc-headline, #invbook.core p.example + p.statblock.example {
+  margin: 0;
+}
+#invbook.core p.blue, #invbook.core p.story-arc-headline, #invbook.core p.example {
+  text-indent: 0;
+}
+#invbook.core p.blue.statblock + ol, #invbook.core p.statblock.story-arc-headline + ol, #invbook.core p.statblock.example + ol {
+  margin: 0.25rem 0;
+}
+#invbook.core .inline-result {
+  --content-link-background: transparent;
+  --content-link-border-color: none;
+}
+#invbook.core .content-link {
+  padding: 0;
+  --content-link-background: transparent;
+  --content-link-border-color: transparent;
+  --content-link-icon-color: black;
+  --content-link-text-color: black;
+}
+#invbook.core ol.blue li::before,
+#invbook.core ul.blue li::before {
+  background-image: url(../assets/core/icons/star-darkblue.svg);
+}
+#invbook.core li.boost, #invbook.core li.limit {
+  margin-left: 0.25rem;
+  text-indent: 0.5rem;
+}
+#invbook.core li.boost::before, #invbook.core li.limit::before {
+  content: "⦾";
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  line-height: 1rem;
+  font-size: 0.8rem;
+  background: none;
+  margin-right: 13px;
+  margin-left: -37px;
+  vertical-align: middle;
+}
+#invbook.core ul:has(+ h2),
+#invbook.core ul:has(+ ul) {
+  margin: 0 auto;
+}
+#invbook.core ul + ul {
+  margin-top: 0;
+}
+
+/*# sourceMappingURL=invincible-core.css.map */
