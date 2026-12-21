@@ -1,63 +1,90 @@
-# Invencivel BR (v1.10.0)
+# Invencível BR
 
-Tradução para português do Brasil do sistema **Invincible - Superhero Roleplaying** (`hodpub/invincible`) para Foundry VTT 14,
-com a terminologia da edição da Tria Editora. Uso interno da mesa.
+![Foundry VTT](https://img.shields.io/badge/Foundry%20VTT-v14-orange)
+![Sistema](https://img.shields.io/badge/sistema-Invincible%202.2%2B-blue)
+![Idioma](https://img.shields.io/badge/idioma-Brasileiro-green)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.1.0-lightgrey)
 
-## Instalação (módulo completo)
+Módulo para **Foundry VTT** que traz o **Invencível: O RPG de Super-Heróis** traduzido para o Brasileiro, com o texto e os termos da edição da Tria Editora.
 
-1. Feche o Foundry.
-2. **Apague** a pasta antiga `Data/modules/invencivel-br` (se existir) e copie esta pasta inteira no lugar. Não misture versões.
-3. Abra o Foundry, ative **Invencivel BR** no mundo e escolha **Configurações > Idioma > Português (Brasil)**.
-4. Confira no console (F12) a linha `Invencivel BR | redirecionamento da tabela de lesões críticas: ...`.
+Ele traduz a interface do sistema **Invincible – Superhero Roleplaying** e traz, em Brasileiro, todo o conteúdo do módulo oficial `invincible-core`: livro, fichas, poderes, tabelas e macros. Não é preciso instalar o `invincible-core`.
 
-Antes de instalar (ou depois de qualquer edição), rode `python tools/verificar.py` (precisa de `pip install plyvel`): ele confere que tudo que o
-`module.json` cita existe, que os packs abrem e que os links internos resolvem.
+---
 
-## O que há no módulo
+## O que ele traz
 
-| Parte | Conteúdo |
+| Compêndio | Conteúdo |
 |---|---|
-| `lang/pt-BR.json` | 323 textos da interface do sistema |
-| `packs/lesoes-criticas` | 14 itens (13 lesões críticas + Aflição), com efeitos embutidos |
-| `packs/tabelas` | Tabela "Lesões Críticas" (1d6) |
-| `packs/macros` | Macro "Rolar Lesão Crítica" |
-| `packs/efeitos` | 24 efeitos em 21 pastas (Poderes, Talentos, Armas) |
-| `packs/fontes-de-poder` | 36 fontes de poder (nome e descrição do livro) |
-| `packs/equipamentos` | 46 equipamentos (17 armas, 9 armas de veículo, 3 armaduras, 17 equipamentos gerais), com automações e efeitos embutidos |
-| `packs/limites` | 40 limites (uma pasta por poder), com automações |
-| `packs/melhorias` | 85 melhorias (uma pasta por poder), com automações e efeitos embutidos |
-| `packs/desvantagens` | 15 desvantagens, com automações e efeitos embutidos |
-| `packs/talentos` | 57 talentos (inclui as 6 especializações de Instruído), com automações e efeitos embutidos |
-| `packs/poderes` | 81 poderes (por nível), com automações, efeitos embutidos e pastas em português |
-| `scripts/traducoes-fixas.mjs` | Traduz textos que o sistema escreve direto no código (avisos, botões, "Novo/Excluir Automação", placeholders). Dicionário no topo do arquivo; opção para desligar em Configurações |
-| `scripts/redirecionar-lesoes.mjs` | Faz o sistema usar a nossa tabela de lesões críticas (sempre ativo com o módulo ligado) |
+| **Livro Básico** | O livro inteiro em 9 diários e 146 páginas, com as artes, as caixas e o visual do original |
+| **Aventuras** | "Dados Básicos": capa, créditos da Edição Brasileira e sumário com links para todo o livro |
+| **Heróis e Vilões** | 64 fichas de personagens dos quadrinhos, conferidas com o livro |
+| **PNJs e Criaturas** | 81 fichas de PNJs, lacaios, criaturas, desafios e veículos |
+| **Poderes** | 81 poderes, com níveis, automações e efeitos |
+| **Melhorias e Limites** | 85 melhorias e 40 limites |
+| **Talentos e Desvantagens** | 57 talentos e 15 desvantagens |
+| **Fontes de Poder** | 36 fontes de poder |
+| **Equipamentos** | 46 armas, armaduras, veículos e equipamentos gerais |
+| **Lesões Críticas** | 14 lesões críticas |
+| **Tabelas de Rolagem** | 49 tabelas, incluindo Lesões Críticas e as tabelas de campanha |
+| **Efeitos** | 24 efeitos de condição (atordoado, imobilizado e outros) |
+| **Macros** | 53 macros para rolar as tabelas, o Sistema de Eventos de Crise e as regras de Dependente |
 
-O Quickstart e os compêndios do `invincible-core` (poderes, melhorias, limites etc.) ainda não foram feitos.
+### Além dos compêndios
 
-## Ferramentas (`tools/`)
+- **Interface em Brasileiro**: fichas, rolagens, avisos e mensagens de dano no chat, inclusive os textos que o sistema escreve direto no código.
+- **Regras do livro automáticas** (podem ser desligadas nas Configurações):
+  - lesões críticas no mesmo atributo: vale só a pior;
+  - Golpe, Emanação e Crescer não se somam: o maior suspende o menor e o religa ao ser desligado;
+  - Aflição e Aflição Poderosa: aplicar uma desliga a outra.
+- **Lesão crítica em Brasileiro**: o sorteio automático do sistema usa a tabela traduzida.
+- **Nível dos poderes na ficha** (Básico, Maior, Extremo, Monstruoso).
 
-- `verificar.py`: verificação de integridade (acima).
-- `compilar.mjs`: compila `src/packs/<nome>` em `packs/<nome>` (`npm install @foundryvtt/foundryvtt-cli`; `node tools/compilar.mjs [pack...]`).
-- `comparar.py`: compara o `en.json` do sistema com o `pt-BR.json` (`--fetch` baixa a versão mais recente do GitHub; `--pendentes` lista chaves novas).
+---
 
-`src/packs/` guarda os arquivos-fonte em JSON. `traducao/` guarda material de apoio (arquivo de poderes feito para o Babele, usado como base futura).
+## Requisitos
 
-## Decisões e correções em relação ao material original
+- Foundry VTT **versão 14**
+- Sistema **Invincible – Superhero Roleplaying** (`invincible`) **2.1.8 ou mais novo** (testado no 2.2.0)
 
-- Os documentos mantêm os mesmos `_id` do original; os UUIDs apontam para os nossos packs (`Compendium.invencivel-br...`).
-- Lesões Esmagado e Empalado: o link "Estabilizando" foi removido; fica o texto do livro ("página 98").
-- Aflição: texto do livro (movimento como ação completa e regra das façanhas).
-- Efeitos: chave `bonus.intuiton` corrigida para `bonus.intuition` (5 efeitos); Barreira com Armadura 3, 4, 5 e 6 por nível (no original, todos 3).
-- "–3 em Ataques de Disparo" (Controlar Clima) e "–2 em Pancadaria e Disparo" (Controlar Escuridão) seguem o livro no nome, mas o efeito reduz
-  todos os testes de Agilidade (e o bônus de Pancadaria), como no original.
-- Fontes de Poder: nome e texto do livro (inclusive "Corpo tecnorgânico", como está no livro). O número D66 do livro não faz parte do nome; irá na tabela de sorteio. Os itens originais apontavam para uma pasta inexistente; na nossa cópia ficam na raiz do pack.
-- Poderes: texto do livro; números corrigidos pelo livro: Telecinese Monstruoso (6 de Dano, alcance 0/5) e Salto Maior (4 zonas sem custo de estresse). Referências "(page <?>)" do livro (não resolvidas na versão beta) foram omitidas.
-- Pendências conhecidas ficam em `pendencias.json` (o verificador as reconhece): hoje, o link de Controlar Animal para o futuro pack `livro-basico`.
-- O script de regras do livro (pior lesão e efeitos exclusivos) está suspenso: guardado em `traducao/regras-do-livro.mjs`, fora do carregamento, até a versão nova. Pendências em `pendencias.json`.
-- Macros: "Item Arremessável - Ataque" (usada pela melhoria Item Arremessável; removida uma linha `debugger;` esquecida) e "Diagnóstico de Tradução" (gera um diário com o que ainda está sem tradução).
-- Efeitos: a pasta de Environment Phasing passou a se chamar "Desmaterialização Ambiental" (termo do livro).
-- Desvantagens: Obcecado corrigido (Intuição –3 e Intelecto –1, como no livro) e Maus Bocados (Recursos –2, como no livro).
-- Lesões críticas: as chaves dos efeitos eram `bonus.system.attributes.<atributo>.value`, que as rolagens do sistema não leem; passaram a `bonus.<atributo>`, como os demais efeitos.
-- Nomes de efeitos no formato "–X em Teste de ..." ou "–X em Atributo".
+O módulo **não depende** do `invincible-core` e funciona com ele desligado.
 
-- Equipamentos: custo e restrição pelas tabelas do livro (Equipamento antimotim passou a Restrito, como no livro); Taser virou "Arma de choque" (termo do livro), com a pasta de efeitos renomeada; as automações das armas de veículo agora têm o nome da própria arma (no módulo todas se chamavam "Autocannon"). Os ícones continuam vindo do módulo `invincible-core` (mantenha-o instalado).
+---
+
+## Instalação
+
+1. Feche o mundo e volte à tela de configuração do Foundry.
+2. Copie a pasta `invencivel-br` para `Data/modules/`. Se houver uma versão antiga, apague-a antes: não misture versões.
+3. Abra o mundo e ative o módulo **Invencível BR** em *Gerenciar Módulos*.
+4. Em *Configurações > Idioma*, escolha **Português (Brasil)** e recarregue.
+
+### Primeiros passos
+
+- Abra o compêndio **Aventuras** e importe **Dados Básicos** para ter a capa e o sumário do livro no mundo.
+- Arraste heróis, poderes e equipamentos dos compêndios para as fichas, como no original.
+
+---
+
+## Configurações
+
+| Opção | O que faz |
+|---|---|
+| Aplicar regras do livro automaticamente | Liga ou desliga as regras automáticas descritas acima |
+| Traduzir textos fixos do sistema | *Completo* (avisos e janelas), *Só avisos* ou *Desligado* |
+
+---
+
+## Observações
+
+- Os infográficos e os títulos de capítulo que são imagens continuam em inglês até a publicação das artes em Brasileiro.
+- Quando o livro e o `invincible-core` divergem, vale o livro.
+- O módulo não traduz a interface geral do Foundry. Para isso, use o módulo de tradução do Foundry para Português (Brasil).
+
+---
+
+## Créditos
+
+- **Invencível: O RPG de Super-Heróis**, Edição Brasileira: Tria Editora.
+- **Invincible – Superhero Roleplaying**: Free League Publishing, sob licença da Skybound Entertainment. *Invincible* foi criado por Robert Kirkman e Cory Walker.
+- Sistema para Foundry VTT e módulo `invincible-core`: Hod Publishing.
+
+Projeto de fã, não oficial e para uso pessoal. Não é afiliado à Tria Editora, à Free League Publishing, à Skybound Entertainment nem à Hod Publishing. Todo o conteúdo do jogo pertence aos seus donos.
